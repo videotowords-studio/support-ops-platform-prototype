@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>模板编辑器 - 支撑运营平台</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="ops-assets/site.css">
+  <script src="ops-assets/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    
+    <aside class="sidebar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">S</span>
+        <span>
+          <strong>支撑运营平台</strong>
+          <small>Site Ops Console</small>
+        </span>
+      </a>
+      
+        <div class="nav-group">
+          <p>概览</p>
+          
+            <a class="nav-item " href="index.html">
+              <span>工作台</span>
+              <em>02-26</em>
+            </a>
+          
+            <a class="nav-item " href="timeline.html">
+              <span>迭代时间线</span>
+              <em>04-02</em>
+            </a>
+          
+        </div>
+      
+        <div class="nav-group">
+          <p>基础平台</p>
+          
+            <a class="nav-item " href="platform.html">
+              <span>代运营平台</span>
+              <em>02-26</em>
+            </a>
+          
+        </div>
+      
+        <div class="nav-group">
+          <p>资源支撑</p>
+          
+            <a class="nav-item " href="resources.html">
+              <span>建站资源</span>
+              <em>03-04</em>
+            </a>
+          
+        </div>
+      
+        <div class="nav-group">
+          <p>模板管理</p>
+          
+            <a class="nav-item " href="page-templates.html">
+              <span>页面模板</span>
+              <em>03-19</em>
+            </a>
+          
+            <a class="nav-item " href="logistics-templates.html">
+              <span>物流模板</span>
+              <em>03-19</em>
+            </a>
+          
+            <a class="nav-item " href="policy-templates.html">
+              <span>政策模板</span>
+              <em>04-02</em>
+            </a>
+          
+            <a class="nav-item " href="notice-templates.html">
+              <span>通知模板</span>
+              <em>04-02</em>
+            </a>
+          
+        </div>
+      
+        <div class="nav-group">
+          <p>编辑</p>
+          
+            <a class="nav-item active" href="template-editor.html">
+              <span>模板编辑器</span>
+              <em>04-02</em>
+            </a>
+          
+        </div>
+      
+    </aside>
+  
+    <div class="main-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">2024-04-02</p>
+          <h1>模板编辑器</h1>
+        </div>
+        <div class="top-actions">
+          <button class="icon-button" data-open-mobile-nav aria-label="打开导航">
+            <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+          <a class="button secondary" href="timeline.html">迭代记录</a>
+          <a class="button primary" href="template-editor.html">新建模板</a>
+        </div>
+      </header>
+      
+    <div class="mobile-nav">
+      
+        <a class="" href="index.html">工作台</a>
+      
+        <a class="" href="platform.html">代运营平台</a>
+      
+        <a class="" href="resources.html">建站资源</a>
+      
+        <a class="" href="page-templates.html">页面模板</a>
+      
+        <a class="" href="logistics-templates.html">物流模板</a>
+      
+        <a class="" href="policy-templates.html">政策模板</a>
+      
+        <a class="" href="notice-templates.html">通知模板</a>
+      
+    </div>
+  
+      <main class="content">
+    <section class="page-intro">
+      <div>
+        <h2>通用模板编辑器</h2>
+        <p>覆盖页面、物流、政策和通知模板，保留原型里的富文本编辑区域，同时补齐发布校验。</p>
+      </div>
+      <div class="inline-actions">
+        <button class="button secondary">保存草稿</button>
+        <button class="button primary">提交审核</button>
+      </div>
+    </section>
+    <section class="editor-layout">
+      <article class="panel">
+        <div class="panel-title"><h2>基础字段</h2><span>模板元数据</span></div>
+        <div class="field-grid one">
+          <label><span>模板名称</span><input value="隐私政策-欧盟站"></label><label><span>适用区域</span><input value="EU / UK"></label><label><span>语言</span><input value="英文"></label><label><span>合规标签</span><input value="GDPR、Cookie、退订"></label><label><span>通知名称</span><input value="春节发货通知"></label><label><span>展示位置</span><input value="商品详情页、结算页、帮助中心"></label><label><span>生效时间</span><input value="2024-02-01 至 2024-02-18"></label><label><span>优先级</span><input value="高"></label>
+        </div>
+      </article>
+      <article class="panel editor-panel">
+        <div class="panel-title"><h2>正文内容</h2><span>富文本</span></div>
+        <div class="toolbar">
+          <button>B</button><button>I</button><button>H1</button><button>列表</button><button>链接</button><button>图片</button><button>变量</button>
+        </div>
+        <textarea>尊敬的用户：
+
+因节假日安排，部分订单发货时效将有所延长。请以订单页展示的预计送达时间为准。
+
+如需帮助，请联系在线客服。</textarea>
+      </article>
+      <article class="panel">
+        <div class="panel-title"><h2>发布校验</h2><span>上线前</span></div>
+        <ul class="check-list compact">
+          <li>已选择适用站点</li>
+          <li>已配置语言和区域</li>
+          <li>已通过敏感词检查</li>
+          <li>已生成移动端预览</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+    </div>
+  </div>
+</body>
+</html>

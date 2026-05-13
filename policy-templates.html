@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>政策模板 - 支撑运营平台</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="ops-assets/site.css">
+  <script src="ops-assets/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    
+    <aside class="sidebar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">S</span>
+        <span>
+          <strong>支撑运营平台</strong>
+          <small>Site Ops Console</small>
+        </span>
+      </a>
+      
+        <div class="nav-group">
+          <p>概览</p>
+          
+            <a class="nav-item " href="index.html">
+              <span>工作台</span>
+              <em>02-26</em>
+            </a>
+          
+            <a class="nav-item " href="timeline.html">
+              <span>迭代时间线</span>
+              <em>04-02</em>
+            </a>
+          
+        </div>
+      
+        <div class="nav-group">
+          <p>基础平台</p>
+          
+            <a class="nav-item " href="platform.html">
+              <span>代运营平台</span>
+              <em>02-26</em>
+            </a>
+          
+        </div>
+      
+        <div class="nav-group">
+          <p>资源支撑</p>
+          
+            <a class="nav-item " href="resources.html">
+              <span>建站资源</span>
+              <em>03-04</em>
+            </a>
+          
+        </div>
+      
+        <div class="nav-group">
+          <p>模板管理</p>
+          
+            <a class="nav-item " href="page-templates.html">
+              <span>页面模板</span>
+              <em>03-19</em>
+            </a>
+          
+            <a class="nav-item " href="logistics-templates.html">
+              <span>物流模板</span>
+              <em>03-19</em>
+            </a>
+          
+            <a class="nav-item active" href="policy-templates.html">
+              <span>政策模板</span>
+              <em>04-02</em>
+            </a>
+          
+            <a class="nav-item " href="notice-templates.html">
+              <span>通知模板</span>
+              <em>04-02</em>
+            </a>
+          
+        </div>
+      
+        <div class="nav-group">
+          <p>编辑</p>
+          
+            <a class="nav-item " href="template-editor.html">
+              <span>模板编辑器</span>
+              <em>04-02</em>
+            </a>
+          
+        </div>
+      
+    </aside>
+  
+    <div class="main-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">2024-04-02</p>
+          <h1>政策模板</h1>
+        </div>
+        <div class="top-actions">
+          <button class="icon-button" data-open-mobile-nav aria-label="打开导航">
+            <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+          <a class="button secondary" href="timeline.html">迭代记录</a>
+          <a class="button primary" href="template-editor.html">新建模板</a>
+        </div>
+      </header>
+      
+    <div class="mobile-nav">
+      
+        <a class="" href="index.html">工作台</a>
+      
+        <a class="" href="platform.html">代运营平台</a>
+      
+        <a class="" href="resources.html">建站资源</a>
+      
+        <a class="" href="page-templates.html">页面模板</a>
+      
+        <a class="" href="logistics-templates.html">物流模板</a>
+      
+        <a class="active" href="policy-templates.html">政策模板</a>
+      
+        <a class="" href="notice-templates.html">通知模板</a>
+      
+    </div>
+  
+      <main class="content">
+    <section class="page-intro">
+      <div>
+        <h2>政策模板管理</h2>
+        <p>管理隐私、Cookie、退换货、服务条款等合规模板。</p>
+      </div>
+      <a class="button primary" href="template-editor.html">新建</a>
+    </section>
+    <section class="filter-bar">
+    
+      <label>
+        <span>关键词</span>
+        <input value="" placeholder="输入名称或编号">
+      </label>
+    
+      <label>
+        <span>状态</span>
+        <input value="全部" placeholder="全部">
+      </label>
+    
+      <label>
+        <span>适用站点</span>
+        <input value="全部" placeholder="全部">
+      </label>
+    
+      <label>
+        <span>负责人</span>
+        <input value="全部" placeholder="全部">
+      </label>
+    
+    <button class="button primary">查询</button>
+    <button class="button secondary">重置</button>
+  </section>
+    <div class="table-card">
+    <div class="table-head">
+      <h2>最近处理</h2>
+      <button class="text-action">导出</button>
+    </div>
+    <div class="responsive-table">
+      <table>
+        <thead><tr><th>名称</th><th>类型</th><th>状态</th><th>操作</th></tr></thead>
+        <tbody>
+          
+            <tr>
+              <td data-label="名称"><strong>Policy-Privacy-EU</strong></td>
+              <td data-label="类型">政策</td>
+              <td data-label="状态"><span class="status muted">欧盟站</span></td>
+              <td data-label="操作"><a href="template-editor.html">查看</a></td>
+            </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+  
+    <section class="panel">
+      <div class="panel-title"><h2>政策模板预览</h2><span>移动端优化</span></div>
+      <div class="preview-box">
+        <div class="phone-preview">
+          <strong>Policy-Privacy-EU</strong>
+          <p>这里展示模板在前台页面的阅读效果，长文本会自动分段，重点字段会被抽出为摘要。</p>
+          <button>我知道了</button>
+        </div>
+        <div class="preview-notes">
+          <p>原型里多个模板列表的筛选条件略有差异，实现时统一为关键词、状态、适用站点、负责人。</p>
+          <p>编辑入口统一跳转到独立 URL，便于分享和回退。</p>
+        </div>
+      </div>
+    </section></main>
+    </div>
+  </div>
+</body>
+</html>

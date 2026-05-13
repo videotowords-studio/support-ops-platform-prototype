@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>建站资源 - 支撑运营平台</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="ops-assets/site.css">
+  <script src="ops-assets/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    
+    <aside class="sidebar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">S</span>
+        <span>
+          <strong>支撑运营平台</strong>
+          <small>Site Ops Console</small>
+        </span>
+      </a>
+      
+        <div class="nav-group">
+          <p>概览</p>
+          
+            <a class="nav-item " href="index.html">
+              <span>工作台</span>
+              <em>02-26</em>
+            </a>
+          
+            <a class="nav-item " href="timeline.html">
+              <span>迭代时间线</span>
+              <em>04-02</em>
+            </a>
+          
+        </div>
+      
+        <div class="nav-group">
+          <p>基础平台</p>
+          
+            <a class="nav-item " href="platform.html">
+              <span>代运营平台</span>
+              <em>02-26</em>
+            </a>
+          
+        </div>
+      
+        <div class="nav-group">
+          <p>资源支撑</p>
+          
+            <a class="nav-item active" href="resources.html">
+              <span>建站资源</span>
+              <em>03-04</em>
+            </a>
+          
+        </div>
+      
+        <div class="nav-group">
+          <p>模板管理</p>
+          
+            <a class="nav-item " href="page-templates.html">
+              <span>页面模板</span>
+              <em>03-19</em>
+            </a>
+          
+            <a class="nav-item " href="logistics-templates.html">
+              <span>物流模板</span>
+              <em>03-19</em>
+            </a>
+          
+            <a class="nav-item " href="policy-templates.html">
+              <span>政策模板</span>
+              <em>04-02</em>
+            </a>
+          
+            <a class="nav-item " href="notice-templates.html">
+              <span>通知模板</span>
+              <em>04-02</em>
+            </a>
+          
+        </div>
+      
+        <div class="nav-group">
+          <p>编辑</p>
+          
+            <a class="nav-item " href="template-editor.html">
+              <span>模板编辑器</span>
+              <em>04-02</em>
+            </a>
+          
+        </div>
+      
+    </aside>
+  
+    <div class="main-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">2024-03-04</p>
+          <h1>建站资源</h1>
+        </div>
+        <div class="top-actions">
+          <button class="icon-button" data-open-mobile-nav aria-label="打开导航">
+            <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+          <a class="button secondary" href="timeline.html">迭代记录</a>
+          <a class="button primary" href="template-editor.html">新建模板</a>
+        </div>
+      </header>
+      
+    <div class="mobile-nav">
+      
+        <a class="" href="index.html">工作台</a>
+      
+        <a class="" href="platform.html">代运营平台</a>
+      
+        <a class="active" href="resources.html">建站资源</a>
+      
+        <a class="" href="page-templates.html">页面模板</a>
+      
+        <a class="" href="logistics-templates.html">物流模板</a>
+      
+        <a class="" href="policy-templates.html">政策模板</a>
+      
+        <a class="" href="notice-templates.html">通知模板</a>
+      
+    </div>
+  
+      <main class="content">
+    <section class="page-intro">
+      <div>
+        <h2>创建建站资源</h2>
+        <p>把 2024-03-04 原型里的长表单拆成四个业务阶段，便于移动端逐段确认。</p>
+      </div>
+      <button class="button primary">提交审核</button>
+    </section>
+    <section class="panel">
+      <div class="stepper">
+        
+          <div class="step active">
+            <span>1</span>
+            <strong>基础信息</strong>
+          </div>
+        
+          <div class="step active">
+            <span>2</span>
+            <strong>素材授权</strong>
+          </div>
+        
+          <div class="step active">
+            <span>3</span>
+            <strong>模板绑定</strong>
+          </div>
+        
+          <div class="step ">
+            <span>4</span>
+            <strong>发布确认</strong>
+          </div>
+        
+      </div>
+    </section>
+    <section class="form-grid">
+      <article class="panel span-2">
+        <div class="panel-title"><h2>资源信息</h2><span>必填</span></div>
+        <div class="field-grid">
+          <label><span>资源名称</span><input value="北美 DTC 独立站"></label><label><span>站点类型</span><input value="品牌官网 / 活动页 / 帮助中心"></label><label><span>业务归属</span><input value="运营一组"></label><label><span>负责人</span><input value="Lina Chen"></label><label><span>上线窗口</span><input value="2024-04-08 10:00"></label><label><span>备注</span><input value="需要继承默认政策、物流和通知模板"></label>
+        </div>
+      </article>
+      <article class="panel">
+        <div class="panel-title"><h2>默认绑定</h2><span>可调整</span></div>
+        <div class="binding-list">
+          <p>页面模板：Page-Hero-默认模板<button>更换</button></p><p>物流模板：Logistics-CN-标准<button>更换</button></p><p>政策模板：Policy-Privacy-EU<button>更换</button></p><p>通知模板：Notice-Holiday-春节<button>更换</button></p>
+        </div>
+      </article>
+      <article class="panel">
+        <div class="panel-title"><h2>资源列表</h2><span>最近</span></div>
+        <div class="mini-list">
+          <p><strong>北美 DTC 独立站</strong><span>Shopify</span><span class="status warning">素材待补</span></p><p><strong>东南亚活动站</strong><span>自研 CMS</span><span class="status info">审核中</span></p><p><strong>欧洲品牌站</strong><span>Headless</span><span class="status success">已创建</span></p><p><strong>国内招商页</strong><span>静态页</span><span class="status muted">草稿</span></p>
+        </div>
+      </article>
+    </section>
+  </main>
+    </div>
+  </div>
+</body>
+</html>
